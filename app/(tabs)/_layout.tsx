@@ -41,8 +41,17 @@ const TabsLayout = () => {
       ),
         
       }}
+
+      
     
     />
+
+
+
+     <Tabs.Screen
+    name="family"
+    options={{ title: "Family Tree" }}
+  />
     <Tabs.Screen
         name="settings"
         options={{
